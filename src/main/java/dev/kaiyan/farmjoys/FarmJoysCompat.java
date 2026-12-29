@@ -153,3 +153,4 @@ public final class FarmJoysCompat {
             return rollForDropRushMethod;
         }
     }
+}
