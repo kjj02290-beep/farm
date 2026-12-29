@@ -30,7 +30,7 @@ side="SERVER"
 [[dependencies.farmjoys]]
 modId="littlejoys"
 mandatory=true
-versionRange="[20.1.21,)"
+versionRange="[20.1.20,)"
 ordering="AFTER"
 side="SERVER"
 
