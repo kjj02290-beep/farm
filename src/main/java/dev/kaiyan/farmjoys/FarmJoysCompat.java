@@ -14,6 +14,7 @@ import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraftforge.common.util.FakePlayer;
 import net.minecraftforge.event.entity.player.PlayerInteractEvent;
 import net.minecraftforge.event.level.BlockEvent;
+import net.minecraftforge.eventbus.api.Event;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
@@ -47,7 +48,7 @@ public final class FarmJoysCompat {
     @SubscribeEvent(priority = EventPriority.HIGH)
     public static void onRightClickCrop(PlayerInteractEvent.RightClickBlock event) {
         if (event.isCanceled()
-                || event.getUseBlock() == PlayerInteractEvent.Result.DENY
+                || event.getUseBlock() == Event.Result.DENY
                 || event.getHand() != InteractionHand.MAIN_HAND) {
             return;
         }
