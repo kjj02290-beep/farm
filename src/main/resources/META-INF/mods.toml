@@ -1,0 +1,42 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="farmjoys"
+version="${file.jarVersion}"
+displayName="Farm & Charm x Little Joys Compatibility"
+displayTest="IGNORE_SERVER_VERSION"
+authors="kaiyan"
+description='''
+Adds Little Joys Drop Rush support for [Let's Do] Farm & Charm crops.
+This is a server-side compatibility mod.
+'''
+
+[[dependencies.farmjoys]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.29,)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.farmjoys]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.farmjoys]]
+modId="littlejoys"
+mandatory=true
+versionRange="[20.1.21,)"
+ordering="AFTER"
+side="SERVER"
+
+[[dependencies.farmjoys]]
+modId="farm_and_charm"
+mandatory=true
+versionRange="[1.0.14,)"
+ordering="AFTER"
+side="SERVER"

@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farm_and_charm"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "littlejoys"
+    }
+  ],
+  "type": "littlejoys:drop_rush",
+  "eventCondition": {
+    "type": "all",
+    "conditions": [
+      {
+        "type": "is_block",
+        "block": "farm_and_charm:tomato_crop"
+      },
+      {
+        "type": "is_state_property",
+        "property": "age",
+        "value": "4"
+      }
+    ]
+  },
+  "lootTable": "farm_and_charm:blocks/tomato_crop"
+}
